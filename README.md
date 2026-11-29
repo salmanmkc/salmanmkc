@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Life is a traveling to the edge of knowledge, then a leap taken."*
+> *"Don't talk about what you have done or what you are going to do."*
 >
-> — **D. H. Lawrence**
+> — **Thomas Jefferson**
+
+<sub>📅 2026-11-29 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
