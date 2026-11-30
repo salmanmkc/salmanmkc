@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The Only Thing That Is Constant Is Change"*
+> *"Sometimes it is harder to deprive oneself of a pain than of a pleasure."*
 >
-> — **Heraclitus**
+> — **F. Scott Fitzgerald**
+
+<sub>📅 2026-11-30 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
