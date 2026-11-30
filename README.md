@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **9°C** (feels 8°C) · Clear  · 💧 85% · 💨 11 km/h · 🕐 18:09 GMT
+🌫️ **7°C** (feels 6°C) · Mist · 💧 94% · 💨 8 km/h · 🕐 00:25 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The one who praises you is a thief. The one who criticizes you is your true friend."*
+> *"You're only given a little spark of madness. You mustn't lose it."*
 >
-> — **Seungsahn**
+> — **Robin Williams**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**conundrum** · /kəˈnʌn.dɹəm/ · _noun_
-> A difficult question or riddle, especially one using a play on words in the answer.
+**luminous** · /ˈluːmɪnəs/ · _adjective_
+> Emitting light; glowing brightly.
 
 ### 📅 On This Day
-📅 **1924** — The Bronx County Bird Club was formed and would go on to lead the Audubon Society's Christmas Bird Count in the eastern US for three years in a row. · [Read more](https://en.wikipedia.org/wiki/Bronx_County_Bird_Club)
+📅 **2018** — A magnitude-7.1 earthquake (aftermath pictured) hit Anchorage, Alaska, causing 117 injuries. · [Read more](https://en.wikipedia.org/wiki/2018_Anchorage_earthquake)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,7 +68,7 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 A pig`s orgasm lasts for 30 minutes.
 
 ### 💡 Dev Tip of the Day
-💡 **SQL**: In SQL, `COALESCE(col1, col2, 'default')` returns the first non-NULL value in the list.
+💡 **Git**: `git switch -` switches to your previous branch — like `cd -` for git.
 <!-- LEARN:END -->
 
 ---
@@ -76,15 +76,15 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 3d ago
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 3d ago
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 4d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4d ago
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 5d ago
-🔒 ...and **4330** contributions to private repositories this year
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 6d ago
+🔒 ...and **4335** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-11-29 18:09 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-11-30 00:25 GMT</sub>
