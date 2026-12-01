@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Obstacles are those frightful things you see when you take your eyes off your goal."*
+> *"Only those who will risk going too far can possibly find out how far one can go."*
 >
-> — **Henry Ford**
+> — **T.S. Eliot**
+
+<sub>📅 2026-12-01 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
