@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **11°C** (feels 8°C) · Patchy rain nearby · 💧 83% · 💨 21 km/h · 🕐 18:11 GMT
+🌤️ **10°C** (feels 7°C) · Light drizzle · 💧 91% · 💨 23 km/h · 🕐 00:33 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Yesterday is the past, tomorrow is the future, today is a gift - that's why it's called the present."*
+> *"You only live once, but if you do it right, once is enough."*
 >
-> — **George Bernard Shaw**
+> — **Mae West**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**luminous** · /ˈluːmɪnəs/ · _adjective_
-> Emitting light; glowing brightly.
+**quintessential** · /ˌkwɪnt.əˈsɛn.ʃəl/ · _adjective_
+> Of the nature of a quintessence (in all senses); ultimate.
 
 ### 📅 On This Day
-📅 **2018** — A magnitude-7.1 earthquake (aftermath pictured) hit Anchorage, Alaska, causing 117 injuries. · [Read more](https://en.wikipedia.org/wiki/2018_Anchorage_earthquake)
+📅 **1955** — Rosa Parks was arrested for refusing to give up her seat on a public bus to a white man in Montgomery, Alabama, United States, sparking the Montgomery bus boycott. · [Read more](https://en.wikipedia.org/wiki/Rosa_Parks)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +68,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Fish that live more than 800 meters below the ocean surface don't have eyes.
 
 ### 💡 Dev Tip of the Day
-💡 **Git**: `git switch -` switches to your previous branch — like `cd -` for git.
+💡 **Python**: `python -m json.tool < file.json` pretty-prints JSON from the command line.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 3h ago
+💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 3h ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4h ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4d ago
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 4d ago
-🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 5d ago
-🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 5d ago
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 6d ago
-🔒 ...and **4356** contributions to private repositories this year
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 5d ago
+🔒 ...and **4363** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-11-30 18:11 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-01 00:33 GMT</sub>
