@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **11°C** (feels 8°C) · Light drizzle · 💧 92% · 💨 22 km/h · 🕐 12:17 GMT
+🌤️ **13°C** (feels 10°C) · Overcast  · 💧 92% · 💨 19 km/h · 🕐 00:29 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"No man will make a great leader who wants to do it all himself or to get all the credit for doing it."*
+> *"There is no excuse for not trying."*
 >
-> — **Andrew Carnegie**
+> — **Barack Obama**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**quintessential** · /ˌkwɪnt.əˈsɛn.ʃəl/ · _adjective_
-> Of the nature of a quintessence (in all senses); ultimate.
+**luminous** · /ˈluːmɪnəs/ · _adjective_
+> Emitting light; glowing brightly.
 
 ### 📅 On This Day
-📅 **1955** — Rosa Parks was arrested for refusing to give up her seat on a public bus to a white man in Montgomery, Alabama, United States, sparking the Montgomery bus boycott. · [Read more](https://en.wikipedia.org/wiki/Rosa_Parks)
+📅 **1899** — Philippine–American War: A 60-man Filipino rearguard was defeated at the Battle of Tirad Pass, but delayed the American advance long enough to ensure President Emilio Aguinaldo's escape. · [Read more](https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +68,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Russians generally answer the phone by saying, "I'm listening".
 
 ### 💡 Dev Tip of the Day
-💡 **Python**: `python -m json.tool < file.json` pretty-prints JSON from the command line.
+💡 **Git**: Use `git cherry-pick -n <SHA>` to apply changes without committing — useful for selective merges.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 14h ago
-💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 15h ago
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 16h ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 5d ago
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 5d ago
-🔒 ...and **4382** contributions to private repositories this year
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 6d ago
+🔒 ...and **4396** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-01 12:17 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-02 00:29 GMT</sub>
