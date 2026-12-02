@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"I am not what happened to me, I am what I choose to become."*
+> *"The two most powerful warriors are patience and time."*
 >
-> — **Carl Jung**
+> — **Leo Tolstoy**
+
+<sub>📅 2026-12-02 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
