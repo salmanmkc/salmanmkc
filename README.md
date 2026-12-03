@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Progress lies not in enhancing what is, but in advancing toward what will be."*
+> *"There are two things a person should never be angry at, what they can help, and what they cannot."*
 >
-> — **Kahlil Gibran**
+> — **Plato**
+
+<sub>📅 2026-12-03 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
