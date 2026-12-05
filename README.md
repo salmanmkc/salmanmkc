@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **11°C** (feels 11°C) · Patchy rain nearby · 💧 90% · 💨 4 km/h · 🕐 18:10 GMT
+🌫️ **8°C** (feels 8°C) · Mist · 💧 96% · 💨 5 km/h · 🕐 00:22 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"It's not how much money you make, it's how much money you keep."*
+> *"To know even one life has breathed easier because you have lived. This is to have succeeded."*
 >
-> — **Robert Kiyosaki**
+> — **Ralph Waldo Emerson**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**eloquent** · /ˈɛl.əˌkwənt/ · _adjective_
-> Fluently persuasive and articulate
+**resilient** · _adjective_
+> (of objects or substances) Returning quickly to original shape after force is applied; elastic.
 
 ### 📅 On This Day
-📅 **1905** — The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire. · [Read more](https://en.wikipedia.org/wiki/Great_Seimas_of_Vilnius)
+📅 **1958** — Britain's first motorway, the Preston Bypass, opened to the public. · [Read more](https://en.wikipedia.org/wiki/Controlled-access_highway)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +68,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Months that begin on a Sunday will always have a `Friday the 13th`.
 
 ### 💡 Dev Tip of the Day
-💡 **VS Code**: `Cmd/Ctrl + D` in VS Code selects the next occurrence of the current selection — multi-cursor editing.
+💡 **SQL**: In SQL, `COALESCE(col1, col2, 'default')` returns the first non-NULL value in the list.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 9h ago
-🌿 Created branch in [`salmanmkc/vadalog-portable`](https://github.com/salmanmkc/vadalog-portable) · 2d ago
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 4h ago
+🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 15h ago
 🔀 opened PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 2d ago
 🍴 Forked [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 2d ago
 🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4d ago
-🔒 ...and **5892** contributions to private repositories this year
+🔒 ...and **5916** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-04 18:10 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-05 00:22 GMT</sub>
