@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Forget mistakes. Forget failure. Forget everything except what you are going to do now and do it. Today is your lucky day!"*
+> *"Nature does not hurry, yet everything is accomplished."*
 >
-> — **Og Mandino**
+> — **Lao Tzu**
+
+<sub>📅 2026-12-05 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
