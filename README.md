@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Nothing like a health problem to turn up the contrast dial for the rest of life."*
+> *"The golden opportunity you are seeking is within yourself."*
 >
-> — **Naval Ravikant**
+> — **Mary Engelbreit**
+
+<sub>📅 2026-12-06 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
