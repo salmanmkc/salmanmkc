@@ -42,25 +42,27 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **9°C** (feels 8°C) · Patchy rain nearby · 💧 86% · 💨 4 km/h · 🕐 18:09 GMT
+🌤️ **8°C** (feels 7°C) · Overcast  · 💧 88% · 💨 4 km/h · 🕐 00:24 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"If we will be quiet and ready enough, we shall find compensation in every disappointment."*
+> *"Truth is the offspring of silence and meditation."*
 >
-> — **Henry David Thoreau**
+> — **Isaac Newton**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**resilient** · _adjective_
-> (of objects or substances) Returning quickly to original shape after force is applied; elastic.
+**ethereal** · /ɪˈθɪə.ɹi.əl/ · _adjective_
+> Pertaining to the hypothetical upper, purer air, or to the higher regions beyond the earth or beyond the atmosphere; celestial; otherworldly.
+>
+> _"ethereal space ethereal regions"_
 
 ### 📅 On This Day
-📅 **2013** — Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others. · [Read more](https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack)
+📅 **1990** — An Italian Air Force military jet, abandoned by its pilot after an on-board fire, crashed into a high school near Bologna, killing 12 students and injuring 88 other people. · [Read more](https://en.wikipedia.org/wiki/Italian_Air_Force)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +70,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Mexico City sinks about 10 inches a year
 
 ### 💡 Dev Tip of the Day
-💡 **SQL**: In SQL, `COALESCE(col1, col2, 'default')` returns the first non-NULL value in the list.
+💡 **Git**: `git blame -L 10,20 file.py` shows who last changed lines 10-20 — great for code history.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 22h ago
-🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 1d ago
+🔀 opened PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · just now
+👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 1d ago
+🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 2d ago
 🔀 opened PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 3d ago
 🍴 Forked [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 3d ago
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 5d ago
-🔒 ...and **5962** contributions to private repositories this year
+🔒 ...and **5999** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-05 18:09 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-06 00:24 GMT</sub>
