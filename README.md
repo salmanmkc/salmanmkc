@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Never allow someone to be your priority while allowing yourself to be their option."*
+> *"Work is always an antidote to depression."*
 >
-> — **Mark Twain**
+> — **Eleanor Roosevelt**
+
+<sub>📅 2026-12-08 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
