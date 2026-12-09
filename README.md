@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Ancient Rule of Twenty-one: if you do anything for twenty-one days in a row, it will be installed as a habit."*
+> *"Obstacles are those frightful things you see when you take your eyes off your goal."*
 >
-> — **Robin Sharma**
+> — **Henry Ford**
+
+<sub>📅 2026-12-09 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
