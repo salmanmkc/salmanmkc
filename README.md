@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"You know the more one does the more one can do."*
+> *"Emancipate yourself from mental slavery, none but ourselves can free our mind."*
 >
-> — **Amelia Earhart**
+> — **Bob Marley**
+
+<sub>📅 2026-12-10 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
