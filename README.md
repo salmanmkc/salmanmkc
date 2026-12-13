@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Don't be afraid to go slowly. Be afraid of stopping."*
+> *"Courage is resistance to fear, mastery of fear - not absence of fear."*
 >
-> — **Zen Proverb**
+> — **Mark Twain**
+
+<sub>📅 2026-12-13 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
