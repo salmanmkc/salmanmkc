@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Your happiness is what truly matters most. Do what you have to do in order to be happy."*
+> *"Any game becomes important when you know and love the players."*
 >
-> — **Brian Tracy**
+> — **W.P. Kinsella**
+
+<sub>📅 2026-12-14 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
