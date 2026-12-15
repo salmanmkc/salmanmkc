@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"You can only lose something that you have, but you cannot lose something that you are."*
+> *"Winners never quit and quitters never win."*
 >
-> — **Eckhart Tolle**
+> — **Vince Lombardi**
+
+<sub>📅 2026-12-15 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
