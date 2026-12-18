@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The secret of change is to focus all your energy not on fighting the old, but on building the new."*
+> *"The more I want to get something done, the less I call it work."*
 >
-> — **Dan Millman**
+> — **Richard Bach**
+
+<sub>📅 2026-12-18 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
