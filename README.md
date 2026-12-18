@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **9°C** (feels 6°C) · Cloudy  · 💧 81% · 💨 17 km/h · 🕐 18:08 GMT
+🌙 **9°C** (feels 6°C) · Clear · 💧 87% · 💨 20 km/h · 🕐 00:20 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"There's no one to perform for. There is just work to be done and lessons to be learned, in all that is around us."*
+> *"The secret to success is to know something nobody else knows."*
 >
-> — **Ryan Holiday**
+> — **David Brinkley**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**verisimilitude** · /vɛɹɪsɪˈmɪlɪtjuːd/ · _noun_
-> The property of seeming true, of resembling reality; resemblance to reality, realism.
+**conflate** · /kɒnˈfleɪt/ · _noun_
+> (biblical criticism) A conflate text, one which conflates multiple version of a text together.
 
 ### 📅 On This Day
-📅 **2016** — The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals. · [Read more](https://en.wikipedia.org/wiki/2016_Irkutsk_mass_methanol_poisoning)
+📅 **1932** — Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League. · [Read more](https://en.wikipedia.org/wiki/Chicago_Stadium)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,7 +68,7 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 There were 240 pedestrian fatalities in New York City in 1994.
 
 ### 💡 Dev Tip of the Day
-💡 **VS Code**: VS Code Sticky Scroll (`editor.stickyScroll.enabled`) pins parent scopes at the top while scrolling.
+💡 **JavaScript**: Use `Promise.allSettled()` when you need all promises to finish, regardless of rejections.
 <!-- LEARN:END -->
 
 ---
@@ -80,11 +80,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 1d ago
 🔀 merged PR in [`actions/runner`](https://github.com/actions/runner) · 1d ago
 👀 PullRequestReview in [`actions/runner`](https://github.com/actions/runner) · 1d ago
-🔒 ...and **7549** contributions to private repositories this year
+🔒 ...and **7572** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-17 18:08 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-18 00:20 GMT</sub>
