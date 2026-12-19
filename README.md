@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Confuse them with your silence and amaze them with your actions."*
+> *"He who cannot be a good follower cannot be a good leader."*
 >
-> — **Unknown**
+> — **Aristotle**
+
+<sub>📅 2026-12-19 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
