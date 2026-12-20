@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌦️ **8°C** (feels 6°C) · Light rain · 💧 81% · 💨 11 km/h · 🕐 18:08 GMT
+🌤️ **9°C** (feels 7°C) · Moderate rain · 💧 94% · 💨 11 km/h · 🕐 00:20 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Know the rules well, so you can break them effectively."*
+> *"It is better to point out your own mistakes than have somebody else do it."*
 >
-> — **Dalai Lama**
+> — **Warren Buffett**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**recalcitrant** · /ɹɪ.ˈkæl.sɪ.tɹənt/ · _noun_
-> A person who is recalcitrant.
+**pernicious** · /pəˈnɪʃəs/ · _adjective_
+> Causing much harm in a subtle way.
 
 ### 📅 On This Day
-📅 **1956** — British physician and suspected serial killer John Bodkin Adams was arrested in connection with the death of Edith Alice Morrell. · [Read more](https://en.wikipedia.org/wiki/John_Bodkin_Adams)
+📅 **1248** — Attempting to form an alliance with the Mongol Empire, Louis IX of France met with two of their envoys while en route to the Seventh Crusade. · [Read more](https://en.wikipedia.org/wiki/Franco-Mongol_alliance)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,7 +68,7 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 When possums are playing `possum`, they are not "playing." They actually pass out from sheer terror.
 
 ### 💡 Dev Tip of the Day
-💡 **Git**: `git reflog` shows your local history of HEAD changes — great for recovering "lost" commits.
+💡 **Node.js**: Use `npx` to run CLI tools without installing them globally: `npx create-react-app my-app`.
 <!-- LEARN:END -->
 
 ---
@@ -78,13 +78,13 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🌿 Created branch in [`salmanmkc/xrblocks`](https://github.com/salmanmkc/xrblocks) · 2d ago
 🌿 Created branch in [`salmanmkc/xrblocks`](https://github.com/salmanmkc/xrblocks) · 2d ago
 🌿 Created branch in [`salmanmkc/xrblocks`](https://github.com/salmanmkc/xrblocks) · 2d ago
-🌿 Created branch in [`salmanmkc/GNM`](https://github.com/salmanmkc/GNM) · 2d ago
 🌿 Created branch in [`salmanmkc/xrblocks`](https://github.com/salmanmkc/xrblocks) · 2d ago
-🔒 ...and **7846** contributions to private repositories this year
+🌿 Created branch in [`salmanmkc/GNM`](https://github.com/salmanmkc/GNM) · 2d ago
+🔒 ...and **7870** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-19 18:08 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-20 00:20 GMT</sub>
