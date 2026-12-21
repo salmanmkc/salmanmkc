@@ -42,25 +42,27 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-⛅ **8°C** (feels 5°C) · Partly cloudy · 💧 81% · 💨 18 km/h · 🕐 18:09 GMT
+🌤️ **6°C** (feels 4°C) · Overcast  · 💧 88% · 💨 14 km/h · 🕐 00:24 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"It is passion that makes man live; wisdom makes one only last."*
+> *"We suffer more often in imagination than in reality."*
 >
-> — **Nicolas Chamfort**
+> — **Seneca**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**pernicious** · /pəˈnɪʃəs/ · _adjective_
-> Causing much harm in a subtle way.
+**taciturn** · /ˈtæsɪtɜːn/ · _adjective_
+> Silent; temperamentally untalkative; disinclined to speak.
+>
+> _"The two sisters could hardly have been more different, one so boisterous and expressive, the other so taciturn and calm."_
 
 ### 📅 On This Day
-📅 **1248** — Attempting to form an alliance with the Mongol Empire, Louis IX of France met with two of their envoys while en route to the Seventh Crusade. · [Read more](https://en.wikipedia.org/wiki/Franco-Mongol_alliance)
+📅 **1826** — Settlers from the United States in Mexican Texas made the first attempt to secede from Mexico, establishing the short-lived Republic of Fredonia. · [Read more](https://en.wikipedia.org/wiki/Mexican_Texas)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +70,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 The Bible, the world's best-selling book, is also the world's most shoplifted book.
 
 ### 💡 Dev Tip of the Day
-💡 **Node.js**: Use `npx` to run CLI tools without installing them globally: `npx create-react-app my-app`.
+💡 **Git**: `git diff --word-diff` shows changes at the word level instead of full lines.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-🌿 Created branch in [`salmanmkc/xrblocks`](https://github.com/salmanmkc/xrblocks) · 3d ago
-🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 2d ago
+🔀 merged PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 3d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 3d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 3d ago
 🔀 opened PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 3d ago
-🔒 ...and **7898** contributions to private repositories this year
+🔀 opened PR in [`google/GNM`](https://github.com/google/GNM) · 3d ago
+🔒 ...and **8130** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-20 18:09 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-21 00:24 GMT</sub>
