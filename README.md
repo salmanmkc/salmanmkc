@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The only way to do great work is to love what you do."*
+> *"Life is a series of choices and all we can do is make them."*
 >
-> — **Colin R. Davis**
+> — **Kamal Ravikant**
+
+<sub>📅 2026-12-21 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
