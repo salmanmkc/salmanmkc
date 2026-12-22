@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Respect is earned by effort not age, all things age without effort."*
+> *"Humor isn't for everyone. It's only for people who want to have fun, enjoy life, and feel alive."*
 >
-> — **C. Sean McGee**
+> — **Anne Wilson Schaef**
+
+<sub>📅 2026-12-22 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
