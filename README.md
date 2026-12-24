@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Never buy a thing you do not want, because it is cheap, it will be dear to you."*
+> *"There's no coming to consciousness without pain"*
 >
-> — **Thomas Jefferson**
+> — **Carl Jung**
+
+<sub>📅 2026-12-24 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
