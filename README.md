@@ -42,25 +42,27 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **11°C** (feels 8°C) · Overcast  · 💧 76% · 💨 19 km/h · 🕐 18:09 GMT
+🌤️ **10°C** (feels 8°C) · Cloudy  · 💧 88% · 💨 18 km/h · 🕐 00:20 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"If you care about someone enough, you'll always be there for them no matter what."*
+> *"Self-control is strength."*
 >
-> — **Roy T. Bennett**
+> — **James Allen**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**voluble** · /ˈvɒl.jʊ.bəl/ · _adjective_
-> (of a person or a manner of speaking) Fluent or having a ready flow of speech; garrulous or loquacious; tonguey.
+**languid** · /ˈlæŋ.ɡwɪd/ · _adjective_
+> Lacking enthusiasm, energy, or strength; drooping or flagging from weakness, fatigue, or lack of energy
+>
+> _"languid breathing"_
 
 ### 📅 On This Day
-📅 **1776** — American Revolutionary War: American troops, overwhelmed by British reinforcements, retreated from the Battle of Iron Works Hill. · [Read more](https://en.wikipedia.org/wiki/American_Revolutionary_War)
+📅 **1914** — World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning the Christmas truce. · [Read more](https://en.wikipedia.org/wiki/World_War_I)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +70,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Mozart wrote the nursery rhyme `twinkle, twinkle, little star` at the age of 5.
 
 ### 💡 Dev Tip of the Day
-💡 **TypeScript**: In TypeScript, `satisfies` checks a type without widening: `const x = {} satisfies Config`.
+💡 **CLI**: `curl -s https://api.example.com | jq .` pretty-prints JSON responses in the terminal.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-🌿 Created branch in [`salmanmkc/urxr-one-arm64-unofficial-driver`](https://github.com/salmanmkc/urxr-one-arm64-unofficial-driver) · 21h ago
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 18h ago
-💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 20h ago
-💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 20h ago
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 21h ago
-🔒 ...and **8229** contributions to private repositories this year
+🌿 Created branch in [`salmanmkc/urxr-one-arm64-unofficial-driver`](https://github.com/salmanmkc/urxr-one-arm64-unofficial-driver) · 1d ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+💬 IssueComment in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 1d ago
+🔒 ...and **8236** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-23 18:09 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-24 00:20 GMT</sub>
