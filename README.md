@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The truly rich men are the ones who have health, loved ones and a work they love."*
+> *"Never test the depth of river with both the feet."*
 >
-> — **Maxime Lagace**
+> — **Warren Buffett**
+
+<sub>📅 2026-12-25 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
