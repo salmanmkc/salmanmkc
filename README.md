@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Who you are is defined by what you're willing to struggle for."*
+> *"It is better to change an opinion than to persist in a wrong one."*
 >
-> — **Mark Manson**
+> — **Socrates**
+
+<sub>📅 2026-12-26 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
