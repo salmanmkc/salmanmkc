@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌦️ **11°C** (feels 7°C) · Light rain · 💧 85% · 💨 24 km/h · 🕐 18:08 GMT
+🌤️ **6°C** (feels 3°C) · Clear  · 💧 79% · 💨 18 km/h · 🕐 00:22 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Your home is where your thoughts find peace."*
+> *"A thing must be loved before it is lovable."*
 >
-> — **Zen Proverb**
+> — **Gilbert Chesterton**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**pristine** · /pɹɪsˈtaɪn/ · _adjective_
-> Unspoiled; still with its original purity; uncorrupted or unsullied.
+**nebulous** · /ˈnɛbjʊləs/ · _adjective_
+> In the form of a cloud or haze; hazy.
 
 ### 📅 On This Day
-📅 **1919** — American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long "Curse of the Bambino". · [Read more](https://en.wikipedia.org/wiki/Babe_Ruth)
+📅 **1979** — Soviet–Afghan War: Soviet troops stormed Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin (pictured) and 200 others. · [Read more](https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,18 +68,18 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 The U.S. Post Office handles 43 percent of the world’s mail.
 
 ### 💡 Dev Tip of the Day
-💡 **Git**: `git switch -` switches to your previous branch — like `cd -` for git.
+💡 **JavaScript**: Use `performance.now()` instead of `Date.now()` in JS for high-resolution timing.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-👀 PullRequestReview in [`google/xrblocks`](https://github.com/google/xrblocks) · 16h ago
-👀 PullRequestReview in [`google/xrblocks`](https://github.com/google/xrblocks) · 16h ago
-💬 IssueComment in [`bambulab/BambuStudio`](https://github.com/bambulab/BambuStudio) · 17h ago
-💬 IssueComment in [`sparkjsdev/spark`](https://github.com/sparkjsdev/spark) · 17h ago
-🐛 opened issue in [`sparkjsdev/spark`](https://github.com/sparkjsdev/spark) · 17h ago
+👀 PullRequestReview in [`google/xrblocks`](https://github.com/google/xrblocks) · 22h ago
+👀 PullRequestReview in [`google/xrblocks`](https://github.com/google/xrblocks) · 22h ago
+💬 IssueComment in [`bambulab/BambuStudio`](https://github.com/bambulab/BambuStudio) · 23h ago
+💬 IssueComment in [`sparkjsdev/spark`](https://github.com/sparkjsdev/spark) · 23h ago
+🐛 opened issue in [`sparkjsdev/spark`](https://github.com/sparkjsdev/spark) · 23h ago
 🔒 ...and **8328** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
@@ -87,4 +87,4 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-26 18:08 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-27 00:22 GMT</sub>
