@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"The attempt to escape from pain, is what creates more pain."*
+> *"He who laughs at himself never runs out of things to laugh at."*
 >
-> — **Gabor Mate**
+> — **Epictetus**
+
+<sub>📅 2026-12-28 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
