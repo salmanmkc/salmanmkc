@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Fear not the path of Truth for the lack of People walking on it."*
+> *"Stop wasting time defending your problems and work on addressing them instead."*
 >
-> — **Robert F. Kennedy**
+> — **Celestine Chua**
+
+<sub>📅 2026-12-29 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
