@@ -42,25 +42,25 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- WEATHER:START -->
 ### ⛅ London (where I'm living right now)
-🌤️ **11°C** (feels 8°C) · Patchy rain nearby · 💧 83% · 💨 19 km/h · 🕐 18:09 GMT
+🌤️ **10°C** (feels 7°C) · Light drizzle · 💧 86% · 💨 21 km/h · 🕐 00:20 GMT
 <!-- WEATHER:END -->
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"If you don't read the newspaper, you're uninformed. If you read the newspaper, you're misinformed."*
+> *"Judgments prevent us from seeing the good that lies beyond appearances."*
 >
-> — **Mark Twain**
+> — **Wayne Dyer**
 <!-- QUOTE:END -->
 
 ---
 
 <!-- LEARN:START -->
 ### 📖 Word of the Day
-**indefatigable** · /ˌɪndɪfəˈtiɡəbəl/ · _adjective_
-> Extremely persistent and untiring.
+**aurora** · /ɔːˈɹɔː.ɹə/ · _noun_
+> An atmospheric phenomenon created by charged particles from the sun striking the upper atmosphere, creating coloured lights in the sky. It is usually named australis or borealis based on whether it is in the Southern or Northern Hemisphere respectively.
 
 ### 📅 On This Day
-📅 **1928** — The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China. · [Read more](https://en.wikipedia.org/wiki/Northern_Expedition)
+📅 **2005** — Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020. · [Read more](https://en.wikipedia.org/wiki/Tropical_Storm_Zeta)
 
 ### 🧠 Random (Potentially Fun) Fact
 <sub>_Automated — not hand-picked by me, just whatever the source says today._</sub>
@@ -68,23 +68,23 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 🧠 Broccoli and cauliflower are the only vegetables that are flowers.
 
 ### 💡 Dev Tip of the Day
-💡 **VS Code**: `Shift+Alt+F` in VS Code auto-formats the current file using the configured formatter.
+💡 **Python**: In Python, use `f"{value:,}"` to format numbers with commas: `f"{1000000:,}"` → `"1,000,000"`.
 <!-- LEARN:END -->
 
 ---
 
 <!-- ACTIVITY:START -->
 ### ⚡ Recent Activity
-🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 4h ago
-👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 5h ago
-👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 6h ago
-👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 7h ago
-💬 IssueComment in [`openai/CLIP`](https://github.com/openai/CLIP) · 1d ago
-🔒 ...and **8431** contributions to private repositories this year
+🔀 opened PR in [`joint-kg-labs/vadalog-portable`](https://github.com/joint-kg-labs/vadalog-portable) · 4h ago
+🔀 merged PR in [`google/xrblocks`](https://github.com/google/xrblocks) · 10h ago
+👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 12h ago
+👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 12h ago
+👀 PullRequestReview in [`actions/actions-runner-controller`](https://github.com/actions/actions-runner-controller) · 13h ago
+🔒 ...and **8434** contributions to private repositories this year
 <!-- ACTIVITY:END -->
 
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=salmanmkc)
 
-<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-29 18:09 GMT</sub>
+<sub>🤖 This README is auto-updated every 6 hours by [GitHub Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/profile-readme-updater.yml) · Last update: 2026-12-30 00:20 GMT</sub>
