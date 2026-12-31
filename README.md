@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Judge your success by what you had to give up in order to get it."*
+> *"Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young."*
 >
-> — **Dalai Lama**
+> — **Henry Ford**
+
+<sub>📅 2026-12-31 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
