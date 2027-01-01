@@ -47,9 +47,9 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Love and compassion are necessities, not luxuries. Without them, humanity cannot survive."*
+> *"Your worth consists in what you are and not in what you have."*
 >
-> — **Dalai Lama**
+> — **Thomas Edison**
 <!-- QUOTE:END -->
 
 ---
