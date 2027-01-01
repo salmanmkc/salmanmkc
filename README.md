@@ -47,9 +47,9 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Circumstances do not make the man, they reveal him."*
+> *"Love and compassion are necessities, not luxuries. Without them, humanity cannot survive."*
 >
-> — **James Allen**
+> — **Dalai Lama**
 <!-- QUOTE:END -->
 
 ---
