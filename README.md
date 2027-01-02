@@ -47,9 +47,11 @@ I enjoy sharing knowledge with other developers. I've hosted and spoken at a num
 
 <!-- QUOTE:START -->
 ### 🌅 Quote of the Day
-> *"Every limit is a beginning as well as an ending."*
+> *"Everyone must choose one of two pains: The pain of discipline or the pain of regret."*
 >
-> — **George Eliot**
+> — **Jim Rohn**
+
+<sub>📅 2027-01-02 · Updated daily by [Actions](https://github.com/salmanmkc/actions-playground/actions/workflows/quote-of-the-day.yml)</sub>
 <!-- QUOTE:END -->
 
 ---
